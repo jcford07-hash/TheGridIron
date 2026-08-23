@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gridiron 100</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <div class="logo">G100</div>
+  <div><h1>Gridiron 100</h1><p>Live Football Squares</p></div>
+</header>
+
+<main>
+<section class="card">
+  <h2>Join or Return</h2>
+  <input id="name" placeholder="Display name">
+  <input id="contact" placeholder="Phone or email">
+  <button id="join">Join / Return to Board</button>
+  <p id="customerStatus"></p>
+</section>
+
+<section class="card">
+  <div class="row">
+    <h2>Live Board</h2>
+    <strong id="count">0 / 100</strong>
+  </div>
+  <div id="turn"></div>
+  <div class="board-scroll"><div id="board"></div></div>
+  <input id="custom" maxlength="60" placeholder="Customization for selected squares">
+  <button id="confirm">Confirm Selected Squares</button>
+</section>
+
+<section class="card">
+  <h2>Waiting List</h2>
+  <div id="queue"></div>
+</section>
+
+<section class="card">
+  <h2>Admin</h2>
+  <input id="adminEmail" placeholder="Admin email">
+  <input id="adminPassword" type="password" placeholder="Password">
+  <button id="adminLogin">Admin Sign In</button>
+
+  <div id="adminPanel" class="hidden">
+    <input id="topTeam" placeholder="Top team">
+    <input id="leftTeam" placeholder="Left team">
+    <button id="saveTeams">Save Team Names</button>
+    <button id="randomize">Randomize 0-9</button>
+    <button id="skip">Skip Current Turn</button>
+    <button id="lock">Lock Board</button>
+    <button id="reset" class="danger">Reset Board</button>
+    <button id="logout">Log Out</button>
+  </div>
+</section>
+</main>
+
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>
